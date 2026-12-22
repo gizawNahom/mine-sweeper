@@ -38,10 +38,10 @@
     "test:types": "tsc -p test/types"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.7",
-    "@babel/preset-env": "^7.29.7",
+    "@babel/core": "^7.29.21",
+    "@babel/preset-env": "^7.29.20",
     "jest": "^30.5.2",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "js-yaml": {
